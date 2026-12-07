@@ -1,17 +1,19 @@
-# Fal — unduhan
+<p align="center"><img src="assets/aranzu-wordmark-black.png" alt="Aranzu" width="360"></p>
 
-Halaman ini hanya berisi installer Fal. Unduh versi terbaru di **[Releases](../../releases/latest)**.
+# Aranzu : AI Clipper Studio — unduhan
+
+Halaman ini hanya berisi installer Aranzu. Unduh versi terbaru di **[Releases](../../releases/latest)**.
 
 | Sistem | File |
 |---|---|
-| Windows 10/11 (64-bit) | `Fal-Setup-<versi>.exe` (installer) atau `Fal-<versi>-windows-x64.zip` (portabel) |
-| macOS | `Fal-<versi>.dmg` |
+| Windows 10/11 (64-bit) | `Aranzu-Setup-<versi>.exe` (installer) atau `Aranzu-<versi>-windows-x64.zip` (portabel) |
+| macOS | `Aranzu-<versi>.dmg` |
 
 ## Sebelum memakai
 
-Fal memerlukan **FFmpeg** (tidak disertakan):
+Aranzu memerlukan **FFmpeg** (tidak disertakan):
 
-- Windows: buka PowerShell, jalankan `winget install ffmpeg`, lalu buka ulang Fal.
+- Windows: buka PowerShell, jalankan `winget install ffmpeg`, lalu buka ulang Aranzu.
 - macOS: `brew install ffmpeg`.
 
 ## Peringatan keamanan saat membuka
@@ -19,6 +21,8 @@ Fal memerlukan **FFmpeg** (tidak disertakan):
 Build ini belum ditandatangani (unsigned):
 
 - **Windows**: muncul "Windows protected your PC" → klik **More info** → **Run anyway**.
-- **macOS**: klik kanan Fal.app → **Open** → **Open**.
+- **macOS**: klik kanan Aranzu.app → **Open** → **Open**.
 
 Cek keaslian file dengan `SHA256SUMS.txt` di setiap rilis.
+
+> Aranzu sebelumnya bernama **Fal**. Rilis lama Fal 1.0.0 masih tersedia di daftar Releases.
