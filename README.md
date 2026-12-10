@@ -11,17 +11,15 @@ Halaman ini hanya berisi installer Aranzu. Unduh versi terbaru di **[Releases](.
 
 ## Sebelum memakai
 
-Aranzu memerlukan **FFmpeg** (tidak disertakan):
-
-- Windows: buka PowerShell, jalankan `winget install ffmpeg`, lalu buka ulang Aranzu.
-- macOS: `brew install ffmpeg`.
+- **macOS (1.1.0 ke atas):** tidak perlu memasang apa pun. FFmpeg dan whisper sudah ada di dalam app.
+- **Windows (1.0.0):** Aranzu memerlukan **FFmpeg**. Buka PowerShell, jalankan `winget install ffmpeg`, lalu buka ulang Aranzu.
 
 ## Peringatan keamanan saat membuka
 
 Build ini belum ditandatangani (unsigned):
 
 - **Windows**: muncul "Windows protected your PC" → klik **More info** → **Run anyway**.
-- **macOS**: klik kanan Aranzu.app → **Open** → **Open**.
+- **macOS**: buka Aranzu sekali dan tutup peringatannya, lalu **System Settings → Privacy & Security** → **Open Anyway**.
 
 Cek keaslian file dengan `SHA256SUMS.txt` di setiap rilis.
 
